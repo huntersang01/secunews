@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-11-30",
+  "sources": {
+    "boannews": {
+      "status": "failed",
+      "items": [],
+      "error": "EGRESS_BLOCKED: WebFetch 실패 (getaddrinfo ENOTFOUND www.boannews.com). 클라우드 세션 네트워크에서 호스트가 해석되지 않음. 1회 시도 후 재시도 안 함."
+    },
+    "kisa_boho": {
+      "status": "failed",
+      "items": [],
+      "error": "EGRESS_BLOCKED: WebFetch 실패 (getaddrinfo ENOTFOUND www.boho.or.kr). 클라우드 세션 네트워크에서 호스트가 해석되지 않음. 1회 시도 후 재시도 안 함."
+    }
+  }
+}
