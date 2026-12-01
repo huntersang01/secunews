@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-02",
+  "sources": {
+    "boannews": {
+      "status": "failed",
+      "items": [],
+      "error": "WebFetch 실패: getaddrinfo ENOTFOUND www.boannews.com (EGRESS/DNS 차단 — 세션 네트워크 허용 도메인에 www.boannews.com 필요)"
+    },
+    "kisa_boho": {
+      "status": "failed",
+      "items": [],
+      "error": "WebFetch 실패: getaddrinfo ENOTFOUND www.boho.or.kr (EGRESS/DNS 차단 — 세션 네트워크 허용 도메인에 www.boho.or.kr 필요)"
+    }
+  }
+}
