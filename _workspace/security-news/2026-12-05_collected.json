@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-05",
+  "sources": {
+    "boannews": {
+      "status": "failed",
+      "items": [],
+      "error": "WebFetch 실패: getaddrinfo ENOTFOUND www.boannews.com (클라우드 세션 네트워크 허용 목록 밖으로 판단됨, DNS 해석 실패). 재시도 안 함 — 세션 네트워크 설정에서 www.boannews.com 허용 필요. GitHub Actions 사전수집 파일(2026-12-05_collected.json)도 아직 없었음."
+    },
+    "kisa_boho": {
+      "status": "failed",
+      "items": [],
+      "error": "WebFetch 실패: getaddrinfo ENOTFOUND www.boho.or.kr (클라우드 세션 네트워크 허용 목록 밖으로 판단됨, DNS 해석 실패). 재시도 안 함 — 세션 네트워크 설정에서 www.boho.or.kr 허용 필요. GitHub Actions 사전수집 파일(2026-12-05_collected.json)도 아직 없었음."
+    }
+  }
+}
