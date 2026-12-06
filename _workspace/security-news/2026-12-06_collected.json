@@ -2,14 +2,31 @@
   "run_date": "2026-12-06",
   "sources": {
     "boannews": {
-      "status": "failed",
-      "items": [],
-      "error": "WebFetch 실패: getaddrinfo ENOTFOUND www.boannews.com (클라우드 세션 네트워크 허용 도메인 밖으로 DNS 해석 실패). 재시도 1회 생략 — 동일 DNS 오류가 확정적이며 세션 네트워크 설정에서 허용 전까지 재시도 무의미."
+      "status": "ok",
+      "items": [
+        {
+          "title": "[단독] 국내 언론사 4곳 악성 스크립트 감염... iOS 18 구버전 노렸다",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147798",
+          "idxno": 147798,
+          "published_at": "12-05 13:12",
+          "category": null,
+          "snippet": "국내 언론사 4곳의 웹사이트 자바스크립트(JS) 파일이 연쇄 변조돼 아이폰 이용자를 겨냥한 악성코드 유포 통로로 악용된 정황이 포착됐다. PC 접속 환경에서는 공격 흔적을 숨기고, 구버전 iOS 단말에만 침투 코드를 내려보내는 수법을 써 해당 뉴스 페이지를 열기만 해도 해킹될 수 있는 구조다. 5일 오전까지도 일부 매체에 악성 코드가 남아 있는 것으로 확인됐다.숨김 아이프레임(iframe) 악성 코드는 4일 오후 2시께 국내 일간지와 인터넷매체 등 언론사 4곳의 웹사이트에서 발견됐다. 화면 밖 보이지 않는 영역에서 외부 신규 도메인"
+        },
+        {
+          "title": "대규모 행사 안전 해법은 ‘공공·민간 혼성 경호’",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147799",
+          "idxno": 147799,
+          "published_at": "12-05 14:17",
+          "category": null,
+          "snippet": "대규모 행사 안전을 위해 공공과 민간이 힘을 합치는 혼성 경호 체계와 민간 경비업법 개선 방안이 논의됐다.대통령경호안전연구회는 5일 서울 중구 LG 서울역 빌딩에서 ‘대규모 행사에 있어서 민간 경호경비의 역할’을 주제로 발표와 토론회를 열었다. 행사에는 경호·경비 분야 전문가와 교수진이 자리해 공공기관과 민간 부문의 협력 모델을 점검했다.발표와 토론에 나선 참석자들은 대규모 행사에서 대통령경호처와 경찰 등 공적 기관의 역할에 더해 민간 경호·경비 업무가 필수적이라고 강조했다. 이를 위해 공공과 민간의 혼성 운용을 뒷받침할 경호이론"
+        }
+      ],
+      "error": null
     },
     "kisa_boho": {
-      "status": "failed",
+      "status": "ok",
       "items": [],
-      "error": "WebFetch 실패: getaddrinfo ENOTFOUND www.boho.or.kr (클라우드 세션 네트워크 허용 도메인 밖으로 DNS 해석 실패). 재시도 1회 생략 — 동일 DNS 오류가 확정적이며 세션 네트워크 설정에서 허용 전까지 재시도 무의미."
+      "error": null
     }
   }
 }
