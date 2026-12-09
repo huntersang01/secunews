@@ -4,12 +4,34 @@
     "boannews": {
       "status": "failed",
       "items": [],
-      "error": "WebFetch 실패: getaddrinfo ENOTFOUND www.boannews.com (클라우드 세션 네트워크에서 도메인 해석 불가. 세션 네트워크 설정에서 www.boannews.com 허용 필요)"
+      "error": "HTTP Error 502: Bad Gateway"
     },
     "kisa_boho": {
-      "status": "failed",
-      "items": [],
-      "error": "WebFetch 실패: getaddrinfo ENOTFOUND www.boho.or.kr (클라우드 세션 네트워크에서 도메인 해석 불가. 세션 네트워크 설정에서 www.boho.or.kr 허용 필요)"
+      "status": "ok",
+      "items": [
+        {
+          "title": "SAP 제품 보안 업데이트 권고",
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73306",
+          "nttId": 73306,
+          "published_at": "2026-12-09",
+          "snippet": null
+        },
+        {
+          "title": "Microsoft 제품 보안 업데이트 권고",
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73307",
+          "nttId": 73307,
+          "published_at": "2026-12-09",
+          "snippet": null
+        },
+        {
+          "title": "MS 12월 보안 위협에 따른 정기 보안 업데이트 권고",
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73308",
+          "nttId": 73308,
+          "published_at": "2026-12-09",
+          "snippet": null
+        }
+      ],
+      "error": null
     }
   }
 }
