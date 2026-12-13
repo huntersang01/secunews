@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-14",
+  "sources": {
+    "boannews": {
+      "status": "failed",
+      "items": [],
+      "error": "WebFetch 실패: getaddrinfo ENOTFOUND www.boannews.com (클라우드 세션 네트워크 허용 도메인 밖이거나 DNS 해석 불가). 재시도 1회 생략 — 도구 안내에 따라 세션 네트워크 허용 설정 전에는 재시도하지 않음."
+    },
+    "kisa_boho": {
+      "status": "failed",
+      "items": [],
+      "error": "WebFetch 실패: getaddrinfo ENOTFOUND www.boho.or.kr (클라우드 세션 네트워크 허용 도메인 밖이거나 DNS 해석 불가). 재시도 1회 생략 — 도구 안내에 따라 세션 네트워크 허용 설정 전에는 재시도하지 않음."
+    }
+  }
+}
