@@ -2,14 +2,31 @@
   "run_date": "2026-12-20",
   "sources": {
     "boannews": {
-      "status": "failed",
-      "items": [],
-      "error": "WebFetch 2회 시도 모두 실패: getaddrinfo ENOTFOUND www.boannews.com (클라우드 세션 네트워크 허용 도메인 밖으로 판단됨)"
+      "status": "ok",
+      "items": [
+        {
+          "title": "서울대 텝스(TEPS) 홈페이지 해킹... 개인정보 유출, 사이트 폐쇄",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148111",
+          "idxno": 148111,
+          "published_at": "12-19 14:45",
+          "category": null,
+          "snippet": "토종 영어시험 ‘텝스’(TEPS) 사이트에서 외부 해킹에 의한 회원 개인정보 유출 사고가 터졌다. 사이트는 보안 점검을 위해 폐쇄된 상태다. 서울대 텝스관리위원회는 19일 공식 블로그에 “외부 비정상적 접근과 공격으로 개인정보가 유출됐다”며 “개인정보를 안전하게 보호하지 못하고 심려와 불편을 끼쳐드려 진심으로 사과드린다”고 밝혔다. 위원회에 따르면, 유출 사고가 발생한 시점은 14일 오전 0시 17분부터 16일 오전 10시 30분까지 약 58시간 동안이다. 침해 사고 및 유출 정황을 인지한 시점은 유출 종료 후 하루가 지난 17일"
+        },
+        {
+          "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148112",
+          "idxno": 148112,
+          "published_at": "12-19 17:39",
+          "category": null,
+          "snippet": "보안·인증 전문기업 한컴위드에서 외부 해킹으로 개인정보 유출 사고가 연이어 발생했다.한컴위드는 “외부의 불법적 접근으로 당사가 보유하고 있던 일부 개인정보가 유출된 사실을 확인했다”며 “고객의 소중한 개인정보를 안전하게 보호하지 못한 점 진심으로 사과드린다”고 밝혔다. 한컴위드는 홈페이지 공지사항에 이같은 내용의 대표이사 명의 ‘개인정보 유출 안내 및 사과문’을 게재했다. 회사에 따르면, 지난달 11월 26일부터 12월 8일 사이 외부의 불법적 접근으로 홈페이지 서버에 보관돼 있던 제품 문의 관련 개인정보 158건이 유출됐다.또 지"
+        }
+      ],
+      "error": null
     },
     "kisa_boho": {
-      "status": "failed",
+      "status": "ok",
       "items": [],
-      "error": "WebFetch 2회 시도 모두 실패: getaddrinfo ENOTFOUND www.boho.or.kr (클라우드 세션 네트워크 허용 도메인 밖으로 판단됨)"
+      "error": null
     }
   }
 }
