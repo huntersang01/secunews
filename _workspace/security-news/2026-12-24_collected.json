@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-24",
+  "sources": {
+    "boannews": {
+      "status": "failed",
+      "items": [],
+      "error": "getaddrinfo ENOTFOUND www.boannews.com — 클라우드 세션 네트워크 허용 목록에 www.boannews.com이 없어 DNS 미해석 (WebFetch 1회 시도, 재시도 생략: 동일 네트워크 차단으로 판단)"
+    },
+    "kisa_boho": {
+      "status": "failed",
+      "items": [],
+      "error": "getaddrinfo ENOTFOUND www.boho.or.kr — 클라우드 세션 네트워크 허용 목록에 www.boho.or.kr이 없어 DNS 미해석 (WebFetch 1회 시도, 재시도 생략: 동일 네트워크 차단으로 판단)"
+    }
+  }
+}
