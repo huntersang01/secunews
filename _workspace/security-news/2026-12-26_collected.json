@@ -1,0 +1,15 @@
+{
+  "run_date": "2026-12-26",
+  "sources": {
+    "boannews": {
+      "status": "failed",
+      "items": [],
+      "error": "WebFetch getaddrinfo ENOTFOUND www.boannews.com (클라우드 세션 네트워크 허용 목록 밖 도메인으로 DNS 해석 실패, 1회 시도)"
+    },
+    "kisa_boho": {
+      "status": "failed",
+      "items": [],
+      "error": "WebFetch getaddrinfo ENOTFOUND www.boho.or.kr (클라우드 세션 네트워크 허용 목록 밖 도메인으로 DNS 해석 실패, 1회 시도)"
+    }
+  }
+}
