@@ -1,0 +1,17 @@
+{
+  "run_date": "2026-12-28",
+  "sources": {
+    "boannews": {
+      "status": "failed",
+      "items": [],
+      "error": "WebFetch getaddrinfo ENOTFOUND www.boannews.com (클라우드 세션 네트워크 허용 목록 밖 도메인으로 판단됨, 재시도 안 함)"
+    },
+    "kisa_boho": {
+      "status": "failed",
+      "items": [],
+      "error": "WebFetch getaddrinfo ENOTFOUND www.boho.or.kr (클라우드 세션 네트워크 허용 목록 밖 도메인으로 판단됨, 재시도 안 함)"
+    }
+  },
+  "collection_mode": "webfetch_fallback",
+  "note": "GitHub Actions 사전수집 파일(2026-12-28_collected.json)이 없었음. WebFetch 폴백 시도 결과 두 출처 모두 DNS 해석 실패. 신규 항목 없음으로 간주하지 말 것 — 수집 실패임."
+}
