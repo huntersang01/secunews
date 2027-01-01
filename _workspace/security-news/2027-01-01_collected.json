@@ -2,14 +2,107 @@
   "run_date": "2027-01-01",
   "sources": {
     "boannews": {
-      "status": "failed",
-      "items": [],
-      "error": "WebFetch 실패: getaddrinfo ENOTFOUND www.boannews.com (클라우드 세션 네트워크 허용 목록 밖 — egress 차단 추정). 재시도 생략."
+      "status": "ok",
+      "items": [
+        {
+          "title": "티맥스티베로 DB 비인가 조회 여파로 티맥스소프트도 개인정보 유출 가능성… 발생 시점·공격 방식 일치",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148378",
+          "idxno": 148378,
+          "published_at": "2026-12-31",
+          "category": null,
+          "snippet": "데이터베이스관리시스템(DBMS) 기업 티맥스티베로와 기업용 소프트웨어 기업 티맥스소프트)에서 시스템 침해 사고 여파로 임직원 및 협력사 개인정보 유출 가능성이 제기됐다. 양사는 각각 홈페이지에 안내문을 게시하고 긴급 대응 및 조사에 착수했다.티맥스티베로는 24일 공지를 내고 사내 업무용 시스템 GTIMS에서 비인가 DB 조회 정황이 확인돼 임직원과 협력사 계정 정보가 유출됐을 가능성이 있다고 밝혔다.같은 날 티맥스소프트 역시 공식 홈페이지에 안내 및 사과문을 올리고, “22일 관계사로부터 침해사고 발생 사실을 통보받았다”고 밝혔다."
+        },
+        {
+          "title": "[배종찬의 보안 빅데이터] 생활가전까지 위협하는 자율해킹 AI의 습격",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148379",
+          "idxno": 148379,
+          "published_at": "01-01 10:20",
+          "category": null,
+          "snippet": "깜짝할 사이에 시스템이 뚫리고, 사람이 대응하기도 전에 피해가 전방위로 확산되는 시대가 열렸다. 기존의 방어 체계가 미처 손쓸 틈도 없이 스스로 공격을 진화시키는 자율해킹은 이제 국가 안보와 국민의 일상을 동시에 위협하는 가장 치명적인 변수로 부상했다. 이 보이지 않는 재난을 방치한다면 단 한 번의 침투가 사회 전반의 신뢰와 경제를 뒤흔드는 연쇄 붕괴로 이어질 수 있다.2026년 연말 보안 지형을 관통한 핵심 ‘이슈’는 ‘자율해킹’이다. 썸트렌드(2026년 11월 30일~12월 30일) ‘빅데이터’ 연관어 분석에서도 ‘자율해킹’을"
+        },
+        {
+          "title": "美 NSA, “P-256·DSA 등 조속히 PQC 전환해야”... AI 해킹 위협에 취약한 암호화 알고리즘 지목",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148380",
+          "idxno": 148380,
+          "published_at": "2026-12-31",
+          "category": null,
+          "snippet": "미국 정부가 디지털 서명에 쓰이는 P-256 타원곡선암호(ECC) 등을 취약한 알고리즘으로 지목하고, 양자내성암호(PQC)로 전환하라고 권고했다.미국 국가안보국(NSA)은 30일(현지시간) 사이버보안및인프라보안국(CISA), 국립 표준기술연구소(NIST) 등과 발표한 ‘양자내성암호에 대한 후속 공동 성명’에서 인공지능(AI) 기반의 새로운 공격에 취약한 암호화 알고리즘을 지목하며, 기업과 기관들에 더 강력한 차세대 암호 체계로 신속히 전환하라고 촉구했다. 이 발표는 2일 NSA가 첨단 AI 기업들이 암호 체계에 대한 ‘중대한 위협’"
+        },
+        {
+          "title": "구글 이어 앤트로픽도 해킹 표적... 아모데이 CEO “내년 보안을 최우선으로”",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148381",
+          "idxno": 148381,
+          "published_at": "2026-12-31",
+          "category": null,
+          "snippet": "구글 인공지능(AI) 모델 소스코드 탈취 사고가 알려진 지 하루 만에 앤트로픽을 겨냥한 유사 해킹 시도가 있었던 사실이 드러났다. 다리오 아모데이 앤트로픽 CEO는 “이번 공격을 방어하는 데 성공했으나 운이 작용했다”며 “2027년엔 개발 속도가 늦어지더라도 보안을 최우선 순위에 두겠다”고 밝혔다.30일(현지시간) 로이터 등 외신에 따르면, 앤트로픽은 구글이 발표한 침해 사고와 비슷한 시기에 자사 시스템에 침투하려는 시도를 탐지해 차단했다. 익명의 소식통은 소스코드, 고객 및 임직원 데이터, AI 모델, 모델 가중치 등 유출이나 피"
+        },
+        {
+          "title": "소노인터내셔널 고객 정보 유출... 내부 설정 오류가 원인",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148382",
+          "idxno": 148382,
+          "published_at": "2026-12-31",
+          "category": null,
+          "snippet": "소노 호텔과 리조트를 운영하는 소노인터내셔널에서 고객 개인정보가 유출됐다. 내부 시스템 설정 오류 때문이다. 소노인터내셔널은 31일 소노호텔앤리조트 홈페이지에 올린 공지에서 “시스템 설정 오류로 고객 개인정보 유출이 확인돼 사과 말씀을 드린다”고 밝혔다. 유출된 개인정보 항목은 입·퇴실일자, 호텔·리조트명, 일부 차량번호와 온라인 회원번호, 이름 등이다. 비밀번호 등 인증 정보는 유출되지 않았다는 설명이다. 구체적 유출 규모와 기간은 밝히지 않았다. 소노인터내셔널은 시스템 운영 과정에서 권한 설정 오류로 일정 기간 일부 고객 정보가"
+        },
+        {
+          "title": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148383",
+          "idxno": 148383,
+          "published_at": "2026-12-31",
+          "category": null,
+          "snippet": "KFC를 운영하는 주식회사 케이에프씨코리아(KFC코리아)에서 외부 공격으로 전현직 임직원과 협력사 관계자 개인정보가 유출되는 사고가 났다.KFC코리아는 31일 “내부 그룹웨어 시스템이 외부 비인가 접근을 받아 일부 개인정보가 유출된 사실을 확인했다”며 “정확한 사고 원인 및 전체 유출 범위를 파악하고 있다”고 공지했다. 26-28일 외부에서 계정정보를 이용해 사내 그룹웨어에 무단 접속, 문서를 다운로드했다는 설명이다. 유출된 일부 문서에 전현직 임직원과 협력사 관계자 개인정보가 포함돼 있었다. 이번 사고로 유출된 임직원 개인정보는"
+        },
+        {
+          "title": "LG CNS 여파 확산에 볼보차코리아까지 뚫렸다... 연말 하루 새 기업·대학·공공 침해 공지 ‘줄줄이’",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=148384",
+          "idxno": 148384,
+          "published_at": "01-01 11:27",
+          "category": null,
+          "snippet": "2026년 마지막 날인 12월 31일, 국내 IT 서비스 대기업과 수입차, 식품, 리조트, 대학, 지방자치단체·공공기관에서 개인정보 유출 및 침해사고 공지가 잇따라 쏟아졌다. 외부 해킹뿐 아니라 위탁 클라우드·기술지원 시스템 침해, 내부 권한 설정 오류까지 사고 유형도 다양하게 나타나면서 연말연시 보안 공백을 노린 공격과 공급망 관리 부실에 대한 우려가 커지고 있다.LG CNS, 클라우드PC·G-CSS 침해 여파... 채용지원자·LG AI연구원까지 번져LG CNS는 31일 밤 11시 10분 공식 공지문을 수정하고, 기존 전·현직 구"
+        }
+      ],
+      "error": null
     },
     "kisa_boho": {
-      "status": "failed",
-      "items": [],
-      "error": "WebFetch 실패: getaddrinfo ENOTFOUND www.boho.or.kr (클라우드 세션 네트워크 허용 목록 밖 — egress 차단 추정). 재시도 생략."
+      "status": "ok",
+      "items": [
+        {
+          "title": "Apache Perl 제품 보안 업데이트 권고",
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73352",
+          "nttId": 73352,
+          "published_at": "2026-12-31",
+          "snippet": null
+        },
+        {
+          "title": "UniFi OS 제품 보안 업데이트 권고",
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73353",
+          "nttId": 73353,
+          "published_at": "2026-12-31",
+          "snippet": null
+        },
+        {
+          "title": "Langfuse 제품 보안 업데이트 권고",
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73354",
+          "nttId": 73354,
+          "published_at": "2026-12-31",
+          "snippet": null
+        },
+        {
+          "title": "Glibc 제품 보안 업데이트 권고",
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73355",
+          "nttId": 73355,
+          "published_at": "2026-12-31",
+          "snippet": null
+        },
+        {
+          "title": "Linux 제품 보안 업데이트 권고",
+          "url": "https://www.boho.or.kr/kr/bbs/view.do?menuNo=205020&bbsId=B0000133&nttId=73356",
+          "nttId": 73356,
+          "published_at": "2026-12-31",
+          "snippet": null
+        }
+      ],
+      "error": null
     }
   }
 }
